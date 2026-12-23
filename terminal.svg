@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 388 108" width="388" height="108" role="img" aria-labelledby="title">
+  <title id="title">Supeem’s interests, from full-stack products to indie games</title>
+  <style>
+    text { font: 14px 'DejaVu Sans Mono', monospace; fill: #c9e6ff }
+    .cyan { fill: #62d5ef }
+    .muted { fill: #8baad4 }
+    @media (prefers-reduced-motion: no-preference) {
+      .line { animation: reveal .12s steps(1,end) backwards }
+      .cursor { animation: blink .8s steps(1,end) 1.6s 3 }
+    }
+    @keyframes reveal { from { opacity: 0 } to { opacity: 1 } }
+    @keyframes blink { 50% { opacity: 0 } }
+  </style>
+  <rect width="388" height="108" rx="6" fill="#0c1627"/>
+  <g transform="translate(14 21)">
+    <text><tspan class="cyan">supeem@afk</tspan><tspan class="muted">:~$ </tspan>./supeem --interests</text>
+    <text y="20" class="line" style="animation-delay:.35s"><tspan class="cyan">[ok]</tspan> Building full-stack products</text>
+    <text y="40" class="line" style="animation-delay:.7s"><tspan class="cyan">[ok]</tspan> Running distributed systems</text>
+    <text y="60" class="line" style="animation-delay:1.05s"><tspan class="cyan">[ok]</tspan> Making indie games</text>
+    <text y="80" class="line" style="animation-delay:1.4s"><tspan class="muted">[..]</tspan> Learning something new<tspan class="cyan cursor">_</tspan></text>
+  </g>
+</svg>
